@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Pixel Nova",
+    "details": "A creative single page application with modern UI/UX principles and interactive elements.",
+    "img": "https://i.ibb.co/kgfTxsF5/pixel-nova-netlify-app.png",
+    "liveLink": "https://skinshajbd.netlify.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/pixel_nova",
+    "serverSiteCode": "",
+    "tech": ["React", "Tailwind", "Framer Motion", "Vite"]
+  },
+  {
+    "name": "Skin Shaj",
+    "details": "Full stack E-commerce platform with dynamic product sorting and secure checkout.",
+    "img": "https://i.ibb.co/PGWtM69S/skinshajbd-netlify-app-1.png",
+    "liveLink": "https://skinshajbd.netlify.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/skin_shaj_client_site",
+    "serverSiteCode": "https://github.com/OviIslmAbir/skin_shaj_server_site",
+    "tech": ["MongoDB", "Express", "React", "Node.js"]
+  },
+  {
+    "name": "Trendixa",
+    "details": "Modern E-commerce solution with advanced filtering and integrated payment gateways.",
+    "img": "https://i.ibb.co/995g8sCx/e-commerce-website-37a4d-web-app.png",
+    "liveLink": "https://e-commerce-website-37a4d.web.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/treadixa_client_site",
+    "serverSiteCode": "https://github.com/OviIslmAbir/treadixa_server_site",
+    "tech": ["Firebase", "React", "Node.js", "Stripe"]
+  },
+  {
+    "name": "Sporty Zone",
+    "details": "Comprehensive web application for sports enthusiasts to track and manage equipment.",
+    "img": "https://i.ibb.co/pbdr0yw/sport-47334-web-app.png",
+    "liveLink": "https://sport-47334.web.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/sportyZone-client-site",
+    "serverSiteCode": "https://github.com/OviIslmAbir/sportyZone-server-site",
+    "tech": ["MERN Stack", "Firebase Auth", "Tailwind"]
+  },
+  {
+    "name": "Toy Land",
+    "details": "MERN stack marketplace for toys with private routes and CRUD operations.",
+    "img": "https://i.ibb.co/DgqyFmW/toy-land-28b08-web-app-1.png",
+    "liveLink": "https://toy-land-28b08.web.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/toyLand-client-site",
+    "serverSiteCode": "https://github.com/OviIslmAbir/toyLand-server-site",
+    "tech": ["MongoDB", "Express", "React", "Node.js"]
+  },
+  {
+    "name": "Cheflo",
+    "details": "Recipe sharing and chef discovery platform with social authentication.",
+    "img": "https://i.ibb.co/f1KsXd5/cheflo-5a75c-web-app.png",
+    "liveLink": "https://cheflo-5a75c.web.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/Cheflo-client-site",
+    "serverSiteCode": "https://github.com/OviIslmAbir/Cheflo-server-site",
+    "tech": ["MERN", "Context API", "Firebase"]
+  },
+  {
+    "name": "Job Hunter",
+    "details": "Feature-rich job search portal with category-based filtering and application tracking.",
+    "img": "https://i.ibb.co/frk0rwX/chipper-malasada-f9e925-netlify-app.png",
+    "liveLink": "https://chipper-malasada-f9e925.netlify.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/job-hunter",
+    "serverSiteCode": "",
+    "tech": ["React", "Recharts", "Netlify"]
+  },
+  {
+    "name": "Knowledge Cafe",
+    "details": "Interactive blogging and time-tracking application for developers.",
+    "img": "https://i.ibb.co/qn5Zfb1/brilliant-beijinho-ce0c2e-netlify-app.png",
+    "liveLink": "https://brilliant-beijinho-ce0c2e.netlify.app/#",
+    "clintSiteCode": "https://github.com/OviIslmAbir/Knowledge-Cafe",
+    "serverSiteCode": "",
+    "tech": ["React", "Toastify", "JSON Server"]
+  },
+  {
+    "name": "AI Universe Hub",
+    "details": "Data-driven hub showcasing AI tools with complex DOM manipulation.",
+    "img": "https://i.ibb.co/gwfWcBC/velvety-beignet-8da56b-netlify-app.png",
+    "liveLink": "https://velvety-beignet-8da56b.netlify.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/AI-Universe-Hub",
+    "serverSiteCode": "",
+    "tech": ["JavaScript", "REST API", "HTML5", "CSS3"]
+  },
+  {
+    "name": "Geometry Book",
+    "details": "Educational tool for interactive geometry calculations and visualizations.",
+    "img": "https://i.ibb.co/Wvp60r4/superlative-squirrel-a1b4e7-netlify-app.png",
+    "liveLink": "https://superlative-squirrel-a1b4e7.netlify.app/#",
+    "clintSiteCode": "https://github.com/OviIslmAbir/Geometry-Book",
+    "serverSiteCode": "",
+    "tech": ["JavaScript", "Algorithms", "Bootstrap"]
+  },
+  {
+    "name": "Justice",
+    "details": "Professional law firm template with focus on typography and clean layout.",
+    "img": "https://i.ibb.co/Z6xLpgD/superlative-syrniki-512797-netlify-app.png",
+    "liveLink": "https://superlative-syrniki-512797.netlify.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/justice",
+    "serverSiteCode": "",
+    "tech": ["HTML5", "CSS3", "Responsive Design"]
+  },
+  {
+    "name": "Architects",
+    "details": "Modern architectural portfolio featuring grid-based design and smooth scrolling.",
+    "img": "https://i.ibb.co/kcpprXY/oviislmabir-github-io-Assignment-2.png",
+    "liveLink": "https://oviislmabir.github.io/Assignment-2/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/Assignment-2",
+    "serverSiteCode": "",
+    "tech": ["HTML5", "CSS3", "Animations"]
+  },
+    {
+    "name": "Skin Shaj BD",
+    "details": "Specialized landing page optimized for high conversion and responsive performance.",
+    "img": "https://i.ibb.co/zHrxkCyh/skinshajbd-web-app.png",
+    "liveLink": "https://skinshajbd.web.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/skin_shaj_landing_page",
+    "serverSiteCode": "",
+    "tech": ["React", "CSS3", "Firebase"]
+  },
+  {
+    "name": "Portfolio",
+    "details": "My personal developer portfolio featuring futuristic terminal design and smooth animations.",
+    "img": "https://i.ibb.co/h1TWvJxK/Screenshot-2026-05-06-120328.png",
+    "liveLink": "https://me-963f1.web.app/",
+    "clintSiteCode": "https://github.com/OviIslmAbir/my-portfolio-client",
+    "serverSiteCode": "https://github.com/OviIslmAbir/my-portfolio-server",
+    "tech": ["React", "Tailwind", "GSAP", "Node.js"]
+  }
+]

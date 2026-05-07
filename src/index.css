@@ -1,0 +1,18 @@
+@import "tailwindcss";
+body {
+  background: radial-gradient(circle at 50% 50%, #0a0a0a 0%, #000000 100%);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Custom Scrollbar for Hacker Vibe */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #06b6d4;
+  border-radius: 10px;
+}
